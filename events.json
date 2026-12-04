@@ -4,6 +4,10 @@
   "windowDays": 120,
   "committees": [
     {
+      "name": "CIVIC",
+      "color": "#2952a3"
+    },
+    {
       "name": "Meeting",
       "color": "#616161"
     },
@@ -22,16 +26,16 @@
   ],
   "events": [
     {
-      "id": "3fvq1b4umbs33nai21gvc998mq_20261203T010000Z",
-      "title": "Socialist Run Club",
-      "start": "2026-12-02T19:00:00-06:00",
-      "end": "2026-12-02T20:00:00-06:00",
+      "id": "36tupd6d4mt1cf8n84hgik5i48",
+      "title": "Salt Dough Ornament-making Party",
+      "start": "2026-12-06T13:00:00-06:00",
+      "end": "2026-12-06T20:00:00-06:00",
       "allDay": false,
-      "location": "Reach out to the Swoletariat Committee for location details.",
-      "description": "This is a weekly run club that meets at 7pm to run or walk together.",
+      "location": "Derron's",
+      "description": "Join your comrades in making salt dough cookie ornaments for our big sale on December 19th, 2026. This is a very casul event. Wear your most comfy clothes (that can also get messy), bring a snack or beverage to share. We can watch movies, listen to music, or just conversate about how terrible capitalism is. Please mark that you are interested if you plan on coming! This will take place at Derron's, if you need the location reach out to him!<br>",
       "url": null,
-      "committee": "Swoletariat",
-      "color": "#00695c",
+      "committee": "CIVIC",
+      "color": "#2952a3",
       "source": "chapter"
     },
     {
