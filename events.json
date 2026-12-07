@@ -462,6 +462,19 @@
       "committee": "Swoletariat",
       "color": "#00695c",
       "source": "chapter"
+    },
+    {
+      "id": "7fr7oi00dv7mm9hi8sdlmaq4bf_20270405T230000Z",
+      "title": "Political Education",
+      "start": "2027-04-05T18:00:00-05:00",
+      "end": "2027-04-05T20:00:00-05:00",
+      "allDay": false,
+      "location": "Manhattan Public Library, 629 Poyntz Ave, Manhattan, KS 66502, USA",
+      "description": "Usually takes place in the collaboration space.",
+      "url": null,
+      "committee": "Political Education",
+      "color": "#8e24aa",
+      "source": "chapter"
     }
   ]
 }
